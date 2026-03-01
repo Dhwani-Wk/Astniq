@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #3b82f6;
+  --color-brand-yellow: #fcd34d;
+  --color-brand-green: #22c55e;
+  --color-brand-orange: #f97316;
+  --color-brand-red: #ef4444;
+  --color-primary-bg: #fdfdfd;
+  --color-primary-text: #111111;
+  --color-primary-border: #111111;
+}
+
+@layer base {
+  body {
+    background-color: #fdfdfd;
+    color: #111111;
+    font-family: 'Space Grotesk', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .neo-brutalism {
+    border: 4px solid #111111;
+    box-shadow: 4px 4px 0px #111111;
+    transition: transform 0.2s;
+  }
+
+  .neo-brutalism-hover:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 8px 8px 0px #111111;
+  }
+
+  .neo-brutalism-active:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #111111;
+  }
+}
